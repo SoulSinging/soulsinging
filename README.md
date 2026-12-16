@@ -25,7 +25,7 @@ SoulSinging文件管理器不是对 Apple Finder.app 源码的复制。Finder �
 
 ## **为什么选择 Rust 重写**
 
-### 1 Rust 带来的工程能力
+### 1. Rust 带来的工程能力
 
 | 方面 | Rust 在项目中的作用 |
 | --- | --- |
@@ -39,7 +39,7 @@ SoulSinging文件管理器不是对 Apple Finder.app 源码的复制。Finder �
 
 Rust 并不意味着所有场景必然比 Finder 更快。Finder 是 Apple 深度优化的系统组件，Swift/AppKit 也有极佳的原生表现。选择 Rust 的核心原因是：在需要自定义并发、批量处理和跨平台底层能力时，它能同时提供性能、安全性和系统互操作能力。
 
-### 2 重写不是把 Finder 再做一遍
+### 2. 重写不是把 Finder 再做一遍
 
 真正驱动这次重写的是用户痛点，而不是“换个语言重写菜单”：
 
@@ -58,7 +58,7 @@ Rust 并不意味着所有场景必然比 Finder 更快。Finder 是 Apple 深�
 
 ## **技术栈对比**
 
-### 3.1 Finder.app 与SoulSinging
+### Finder.app 与SoulSinging
 
 | 层次 | Finder.app | SoulSinging文件管理器 |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Rust commands
 
 ## **功能异同**
 
-### 1 与 Finder 一致或接近的能力
+### 1. 与 Finder 一致或接近的能力
 
 -图标、列表、分栏视图浏览；目录进入、前进后退、路径历史。
 -复制、剪切、粘贴、移动、重命名、创建副本、新建文件夹/文件。
@@ -98,7 +98,7 @@ Rust commands
 -压缩、解压、设置壁纸、查看文件信息、显示/隐藏隐藏文件。
 -外部磁盘/卷的查看与推出；目录内容排序和自然排序。
 
-### 2 SoulSinging相对 Finder 的增强
+### 2. SoulSinging相对 Finder 的增强
 
 | 能力 | 说明 |
 | --- | --- |
