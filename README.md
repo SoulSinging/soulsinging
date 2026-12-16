@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/soulsinging_logo.png" alt="SoulSinging" width="240"></p>
 
-<dev align="center"># **SoulSinging文件管理器**</dev>
+<h1 align="center"> SoulSinging文件管理器</h1>
 
 ## **应用平台**
 
