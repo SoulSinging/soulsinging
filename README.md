@@ -200,5 +200,7 @@ Rust commands
 [https://github.com/SoulSinging/soulsinging](https://github.com/SoulSinging/soulsinging)
 
 百度网盘下载地址：
+
   百度网盘分享的文件：SoulSinging
+  
   链接: [https://pan.baidu.com/s/1NOE-KjrfEwjmdjM6pIhYUg?pwd=bd4x] 提取码: bd4x
