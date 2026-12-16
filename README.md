@@ -1,6 +1,6 @@
-# **SoulSinging文件管理器**
+<p align="center"><img src="assets/soulsinging_logo.png" alt="SoulSinging" width="240"></p>
 
-![1-1](1-1.png)
+<dev align="center"># **SoulSinging文件管理器**</dev>
 
 ## **应用平台**
 
@@ -183,9 +183,11 @@ Rust commands
 
 ## **截图预览：**
 
-![1-7](1-7.jpg)
+![1-1](/assets/1-1.png)
 
-![1-8](1-8.jpg)
+![1-7](/assets/1-7.jpg)
+
+![1-8](/assets/1-8.jpg)
 
 ## **是否收费**
 
