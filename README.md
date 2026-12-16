@@ -21,7 +21,7 @@ SoulSinging文件管理器不是对 Apple Finder.app 源码的复制。Finder �
 
 目标不是逐项复刻 Finder 的全部系统功能，而是做一个熟悉、可控、适合重度本地文件工作的文件管理器。
 
-当前实现以 macOS 为主，核心代码按平台分离：macOS 使用 Finder 原生替身、Quick Look、NSWorkspace 图标、AirDrop、Finder 标签等能力；Windows/Linux 保留适配分支。
+当前实现以 macOS 为主，核心代码按平台分离：macOS 使用 Finder 原生替身、Quick Look、NSWorkspace 图标、AirDrop、Finder 标签等能力；
 
 ## **为什么选择 Rust 重写**
 
@@ -196,7 +196,9 @@ Rust commands
 ## **官方网站**
 
 [www.soulsinging.cn](https://www.soulsinging.cn)
-https://github.com/SoulSinging/soulsinging
+
+[https://github.com/SoulSinging/soulsinging](https://github.com/SoulSinging/soulsinging)
+
 百度网盘下载地址：
-        百度网盘分享的文件：SoulSinging
-        链接: https://pan.baidu.com/s/1NOE-KjrfEwjmdjM6pIhYUg?pwd=bd4x 提取码: bd4x
+  百度网盘分享的文件：SoulSinging
+  链接: [https://pan.baidu.com/s/1NOE-KjrfEwjmdjM6pIhYUg?pwd=bd4x] 提取码: bd4x
