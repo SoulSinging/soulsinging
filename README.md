@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/soulsinging_logo.png" alt="SoulSinging" width="240"></p>
+<p align="center"><img src="assets/soulsinging-logo.png" alt="SoulSinging" width="240"></p>
 
 <h1 align="center"> SoulSinging文件管理器</h1>
 
