@@ -78,7 +78,7 @@ Rust 并不意味着所有场景必然比 Finder 更快。Finder 是 Apple 深�
 | 查重/哈希 | 系统无内置查重工具 | SHA-256 查重、MD5/SHA/CRC32 多算法哈希、`rayon` 并行、头尾分块预筛 |
 | 标签/分享 | Finder 标签、AirDrop、共享菜单 | 调用系统标签编辑器和 AirDrop；Quick Look 原生预览；可在访达中显示 |
 | 数据存储 | 系统元数据、Spotlight 索引、系统偏好 | 应用数据目录 JSON、localStorage、内存/磁盘缩略图缓存，本地优先 |
-| 多平台 | 仅 macOS | 架构保留 Windows/Linux 适配；macOS 功能最完整 |
+| 多平台 | 仅 macOS | 100%适配；macOS 功能最完整；架构保留 Windows/Linux，后续完善后另行发布 |
 
 ```text
 Vue 3 / TypeScript UI
